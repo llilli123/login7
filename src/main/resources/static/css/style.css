@@ -1,0 +1,102 @@
+:root{
+  --font-size:16px;
+  --background:#ffffff;
+  --foreground:#0b0b0c;
+  --card:#ffffff;
+  --card-foreground:#0b0b0c;
+  --primary:#030213;
+  --primary-foreground:#ffffff;
+  --muted-foreground:#717182;
+  --input-background:#f3f3f5;
+  --border:rgba(0,0,0,.1);
+  --radius:10px;
+}
+
+/* Dark mode activando .dark en <html> o <body> */
+.dark{
+  --background:#121212;
+  --foreground:#f5f5f7;
+  --card:#171717;
+  --card-foreground:#f5f5f7;
+  --primary:#eaeafd;
+  --primary-foreground:#1c1b2b;
+  --muted-foreground:#a0a0aa;
+  --input-background:#222226;
+  --border:#2b2b31;
+}
+
+/* ===== Base ===== */
+html{ font-size:var(--font-size); }
+body{
+  margin:0;
+  font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial,sans-serif;
+  background:var(--background);
+  color:var(--foreground);
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* ===== Card ===== */
+.login-card{
+  background:var(--card);
+  color:var(--card-foreground);
+  width: min(420px, 92vw);
+  padding:2rem;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.title{ margin:0 0 .25rem; font-size:1.6rem; font-weight:600; text-align:center; }
+.subtitle{ margin:0 0 1.5rem; color:var(--muted-foreground); text-align:center; }
+
+/* ===== Forms ===== */
+.form-label{
+  display:block;
+  margin:.75rem 0 .35rem;
+  font-weight:600;
+}
+
+.input-wrap{
+  display:flex;
+  align-items:center;
+  background:var(--input-background);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:.6rem .75rem;
+  gap:.5rem;
+}
+
+.input-wrap .icon{
+  width:20px; height:20px; flex:0 0 20px;
+  color:var(--muted-foreground);
+  display:block;
+}
+
+.input-wrap input{
+  border:0; outline:0; background:transparent;
+  width:100%;
+  font-size:1rem; color:var(--foreground);
+}
+
+/* ===== Button ===== */
+.btn{
+  margin-top: .75rem;
+  width:100%;
+  border:0; border-radius:var(--radius);
+  padding:.8rem 1rem;
+  background:var(--primary);
+  color:var(--primary-foreground);
+  font-weight:700; cursor:pointer;
+  transition:transform .02s ease, filter .2s ease;
+}
+.btn:hover{ filter:brightness(1.05); }
+.btn:active{ transform:translateY(1px); }
+
+/* ===== Divider opcional ===== */
+.divider{
+  margin-top:1.25rem;
+  height:1px; background:var(--border);
+}

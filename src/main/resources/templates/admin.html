@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head><meta charset="UTF-8"><title>Admin</title></head>
+<body>
+  <h2>Panel Admin</h2>
+  <p th:text="'Hola ADMIN ' + ${username}"></p>
+  <p><a th:href="@{/}">Volver</a></p>
+</body>
+</html>

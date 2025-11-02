@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio</title>
+  <!-- enlace al CSS en static/css -->
+  <link rel="stylesheet" href="/css/style-home.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="login-card">
+    <h2>Inicio</h2>
+    <p th:text="'Hola, ' + ${username} + ' 👋'"></p>
+
+    <p><a th:href="@{/admin}">Zona Admin</a> (solo ADMIN)</p>
+
+    <form th:action="@{/logout}" method="post">
+      <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}"/>
+      <button type="submit" class="btn">Cerrar sesión</button>
+    </form>
+
+    <p><a th:href="@{/h2-console}">Consola H2</a></p>
+  </div>
+</body>
+</html>
